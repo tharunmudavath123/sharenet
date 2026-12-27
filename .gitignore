@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+professional-backend-structure/public/temp/*
+!professional-backend-structure/public/temp/.gitkeep
