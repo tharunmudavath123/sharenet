@@ -4,6 +4,8 @@
 
 <h1 align="center">ShareNet</h1>
 
+[Live preview](https://sharenet-tz7a.onrender.com) · [Original ShareNet project](https://github.com/Pranilash/ShareNet-Web)
+
 ## Render deployment
 
 Build with `npm ci --prefix ShareNet --include=dev && npm run build --prefix ShareNet && npm ci --prefix professional-backend-structure`. Start with `cd professional-backend-structure && node serve.js`. Check `/healthz` for the active mode.
@@ -68,7 +70,7 @@ ShareNet is not a single shared marketplace. It is a **multi-tenant platform whe
 
 **Why this matters:** A student at IIIT Lucknow sees only items, lost posts, and wanted requests from IIIT Lucknow. This keeps the experience hyperlocal, relevant, and trustworthy — exactly how a campus community should work. And yet, the entire system runs on a single deployment, making it operationally simple and cost-effective to scale to hundreds of colleges.
 
-> **100+ Indian college domains supported out of the box** — IIITs, IITs, NITs, and more. New domains are auto-detected or can be added via [GitHub Issues](https://github.com/Pranilash/ShareNet-Web/issues).
+> **100+ Indian college domains supported out of the box** — IIITs, IITs, NITs, and more. New domains are auto-detected or can be added via [GitHub Issues](https://github.com/tharunmudavath123/sharenet/issues).
 
 ---
 
@@ -227,7 +229,7 @@ Enter Email → Detect College Domain → Send 6-Digit OTP (Resend API) → Veri
 - Supports **100+ Indian college domains** (IIITs, IITs, NITs, and more)
 - Dynamically detects valid `.edu` / `.ac.in` / `.edu.in` patterns
 - Items are automatically scoped to the user's `collegeDomain` — students only see items from their own campus
-- New colleges can be added via [GitHub Issues](https://github.com/Pranilash/ShareNet-Web/issues)
+- New colleges can be added via [GitHub Issues](https://github.com/tharunmudavath123/sharenet/issues)
 
 ---
 
@@ -392,7 +394,7 @@ ShareNet is open source. We welcome contributions from the community.
 4. Push to branch (`git push origin feature/your-feature`)
 5. Open a Pull Request
 
-Have a college that's not supported? [Open an issue](https://github.com/Pranilash/ShareNet-Web/issues) and we'll add the domain.
+Have a college that's not supported? [Open an issue](https://github.com/tharunmudavath123/sharenet/issues) and we'll add the domain.
 
 ---
 
